@@ -336516,5 +336516,44 @@
   "exists_in_zotero": "[新增]",
   "tier": null,
   "coarse_card": null
+ },
+ {
+  "id": "W4409679099",
+  "doi": "10.1093/qje/qjag058",
+  "title_en": "Generative AI And Creative Goods: Market Expansion, Crowd-Out, and Copyright",
+  "title_zh": null,
+  "authors": [
+   {
+    "name": "Samuel G Goldberg",
+    "oa_id": null
+   },
+   {
+    "name": "H Tai Lam",
+    "oa_id": null
+   }
+  ],
+  "year": 2026,
+  "date": "2026-11-24",
+  "journal": "QJE",
+  "type": "article",
+  "cited_by_count": 18,
+  "abstract_en": "We study how generative artificial intelligence (GenAI) affects creative goods markets using data from a large stock images marketplace. In December 2022, the platform announced it would allow artists to sell GenAI-produced images, subject to two conditions: all GenAI images must be labeled, and GenAI would be prohibited in certain markets. We exploit this policy variation using a difference-in-differences design. We estimate a 136% increase in image production and 47% increase in active artists, accompanied by a 15% decline in non-GenAI production and 29% decline in non-GenAI active artists. On the demand side, total sales increase by 82%, but non-GenAI sales fall by 28% and non-GenAI sales rates decline by 3 percentage points. We use image embeddings to develop novel measures of image quality, characteristics, and market composition. We find that quality (measured as predicted sales probability) increases by 9 percentage points overall and 2 percentage points for non-GenAI content, suggesting low-quality non-GenAI artists exit. Our product characteristic measures indicate that GenAI production is heavily concentrated in characteristic space, potentially limiting the value of these images to the market. Non-GenAI production responds to GenAI by differentiating into niches. We discuss implications for copyright policy and the longer-run sustainability of original creative work.",
+  "abstract_src": "openalex",
+  "branches": [],
+  "tags": [
+   "AI",
+   "数字平台"
+  ],
+  "source_channels": [
+   "kw:artificial intelligence"
+  ],
+  "first_seen": "2026-11-30",
+  "refs_in_library": [],
+  "wp_of": null,
+  "published_as": null,
+  "superseded": false,
+  "exists_in_zotero": "[新增]",
+  "tier": null,
+  "coarse_card": null
  }
 ]
